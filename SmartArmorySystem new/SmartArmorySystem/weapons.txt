@@ -1,0 +1,5 @@
+123,abc,ak,false,
+456,yg,tt,true,hassan
+123,n,m,false,
+01,uzi,smg,true,stranger
+12,ak47,assault,true,hassan

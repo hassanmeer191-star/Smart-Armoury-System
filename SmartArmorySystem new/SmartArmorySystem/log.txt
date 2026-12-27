@@ -1,0 +1,10 @@
+Assigned abc (ID: 123) to hassan
+Assigned yg (ID: 456) to hassan
+Assigned l (ID: 125) to o
+Assigned n to n
+Assigned uzi (ID: 01) to stranger
+Assigned ak (ID: 12) to hassan
+Returned abc (ID: 123) by hassan
+Assigned ak47 (ID: 12) to hassan
+Returned n (ID: 123) by n
+Assigned q (ID: 111) to hasssan
